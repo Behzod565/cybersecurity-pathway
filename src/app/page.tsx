@@ -1,3 +1,4 @@
+import Link from "next/link";
 const stages = [
   {
     number: "01",
@@ -77,12 +78,12 @@ const resources = [
 ];
 
 const specializations = [
-  ["01", "Offensive Security", "Understand vulnerabilities through authorized security testing."],
-  ["02", "Defensive Security", "Learn monitoring, detection, incident response and defense."],
-  ["03", "Security Research", "Investigate security problems and develop original solutions."],
-  ["04", "Cryptography", "Explore encryption, mathematical foundations and secure protocols."],
-  ["05", "Application Security", "Design, assess and improve the security of software."],
-  ["06", "AI & Cybersecurity", "Study machine learning applications and security challenges."],
+  ["01", "Offensive Security", "Understand vulnerabilities through authorized security testing.", "offensive-security"],
+  ["02", "Defensive Security", "Learn monitoring, detection, incident response and defense.", "defensive-security"],
+  ["03", "Security Research", "Investigate security problems and develop original solutions.", "security-research"],
+  ["04", "Cryptography", "Explore encryption, mathematical foundations and secure protocols.", "cryptography"],
+  ["05", "Application Security", "Design, assess and improve the security of software.", "application-security"],
+  ["06", "AI & Cybersecurity", "Study machine learning applications and security challenges.", "ai-cybersecurity"],
 ];
 
 export default function Home() {
@@ -246,12 +247,19 @@ export default function Home() {
         </div>
 
         <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {specializations.map(([number, title, description]) => (
-            <article key={number} className="rounded-xl border border-white/[0.08] bg-[#101722] p-6 transition hover:border-emerald-400/40">
+          {specializations.map(([number, title, description, slug]) => (
+            <Link
+              key={number}
+              href={`/specializations/${slug}`}
+              className="group rounded-xl border border-white/[0.08] bg-[#101722] p-6 transition duration-200 hover:-translate-y-1 hover:border-emerald-400/50 hover:bg-[#131e2a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-400"
+            >
               <span className="text-sm font-bold text-emerald-400">{number} / TRACK</span>
-              <h3 className="mt-5 text-lg font-semibold">{title}</h3>
+              <h3 className="mt-5 text-lg font-semibold transition group-hover:text-emerald-300">{title}</h3>
               <p className="mt-3 text-sm leading-6 text-slate-400">{description}</p>
-            </article>
+              <p className="mt-6 text-sm font-semibold text-emerald-400">
+                Explore track <span aria-hidden="true">→</span>
+              </p>
+            </Link>
           ))}
         </div>
       </section>
