@@ -104,7 +104,7 @@ export const networkSecurityStage: Stage = {
           "Understand VPN architecture, encrypted tunnels, remote access and secure communication principles.",
           "Intermediate",
           4,
-          ["network-security-fundamentals", "symmetric-asymmetric-encryption", "digital-signatures-pki"],
+          ["network-security-fundamentals", "symmetric-asymmetric-encryption"],
           [
             "Explain how VPNs protect network communications.",
             "Compare remote-access and site-to-site VPN architectures.",
@@ -473,7 +473,7 @@ export const securityAssessmentCapstoneStage: Stage = {
           "Understand authorization, rules of engagement, assessment scope, safety boundaries and responsible reporting.",
           "Advanced",
           4,
-          ["risk-management", "network-security-fundamentals", "web-security-principles"],
+          ["risk-management"],
           [
             "Define scope, objectives and authorization requirements for an assessment.",
             "Explain rules of engagement and assessment safety boundaries.",
@@ -549,7 +549,7 @@ export const securityAssessmentCapstoneStage: Stage = {
           "Learn to communicate security findings clearly, prioritize recommendations and verify remediation.",
           "Advanced",
           4,
-          ["security-control-validation", "incident-handling"],
+          ["security-control-validation"],
           [
             "Write clear findings with evidence, impact and context.",
             "Recommend practical remediation actions based on risk.",

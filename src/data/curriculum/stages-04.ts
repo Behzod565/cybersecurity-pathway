@@ -26,7 +26,7 @@ export const cybersecurityFundamentalsStage: Stage = {
             "Identify security requirements in practical scenarios.",
             "Understand how security controls support the CIA triad.",
           ],
-          prerequisites: ["computer-architecture", "network-types"],
+          prerequisites: [],
           exercises: [
             "Classify security scenarios according to the CIA triad.",
             "Analyze how different incidents affect confidentiality, integrity and availability.",
@@ -109,7 +109,7 @@ export const cybersecurityFundamentalsStage: Stage = {
             "Explain multi-factor authentication.",
             "Compare password-based and passwordless authentication.",
           ],
-          prerequisites: ["linux-permissions", "cia-triad"],
+          prerequisites: ["cia-triad"],
           exercises: [
             "Compare authentication methods used in common systems.",
             "Design an authentication policy for a hypothetical application.",
@@ -192,7 +192,7 @@ export const cybersecurityFundamentalsStage: Stage = {
             "Distinguish hashing from encryption.",
             "Understand password hashing and salting.",
           ],
-          prerequisites: ["python-fundamentals", "cia-triad"],
+          prerequisites: ["python-fundamentals"],
           exercises: [
             "Calculate and compare hashes of sample files.",
             "Demonstrate how a small input change affects a hash.",
@@ -217,7 +217,7 @@ export const cybersecurityFundamentalsStage: Stage = {
             "Compare symmetric and asymmetric encryption.",
             "Understand basic key management principles.",
           ],
-          prerequisites: ["cryptographic-hashing"],
+          prerequisites: [],
           exercises: [
             "Compare common encryption use cases.",
             "Illustrate public-key encryption with a conceptual example.",
@@ -325,7 +325,7 @@ export const cybersecurityFundamentalsStage: Stage = {
             "Identify organizational security responsibilities.",
             "Understand security awareness and policy compliance.",
           ],
-          prerequisites: ["risk-management", "identity-management"],
+          prerequisites: ["risk-management"],
           exercises: [
             "Draft a basic acceptable-use policy.",
             "Create a security awareness checklist.",

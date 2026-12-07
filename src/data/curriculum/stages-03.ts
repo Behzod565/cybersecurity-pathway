@@ -108,7 +108,7 @@ export const programmingStage: Stage = {
             "Write conditional statements and loops.",
             "Understand basic input and output.",
           ],
-          prerequisites: ["python-fundamentals"],
+          prerequisites: [],
           exercises: [
             "Write a command-line calculator in C.",
             "Create programs using loops and conditional statements.",
@@ -189,7 +189,7 @@ export const programmingStage: Stage = {
             "Compare insertion, deletion and access operations.",
             "Understand basic time-complexity differences.",
           ],
-          prerequisites: ["python-oop", "c-pointers-memory"],
+          prerequisites: ["c-pointers-memory"],
           exercises: [
             "Implement a dynamic list in Python.",
             "Build a simple linked list.",
@@ -430,7 +430,7 @@ export const programmingStage: Stage = {
             "Use CSS selectors and layout systems.",
             "Understand responsive design fundamentals.",
           ],
-          prerequisites: ["python-functions"],
+          prerequisites: [],
           exercises: [
             "Build a simple multi-section webpage.",
             "Create an accessible form.",
@@ -454,7 +454,7 @@ export const programmingStage: Stage = {
             "Understand DOM manipulation and browser events.",
             "Use asynchronous programming fundamentals.",
           ],
-          prerequisites: ["html-css", "python-functions"],
+          prerequisites: ["html-css"],
           exercises: [
             "Create an interactive webpage.",
             "Validate form inputs in the browser.",
@@ -478,7 +478,7 @@ export const programmingStage: Stage = {
             "Understand headers, cookies and sessions conceptually.",
             "Describe the roles of browsers, servers and APIs.",
           ],
-          prerequisites: ["javascript-fundamentals", "http-https"],
+          prerequisites: ["http-https"],
           exercises: [
             "Inspect requests to a website you own or a permitted practice service.",
             "Draw a basic client-server architecture diagram.",

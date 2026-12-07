@@ -77,7 +77,7 @@ export const operatingSystemsSecurityStage: Stage = {
             "Understand process scheduling.",
             "Recognize common inter-process communication methods.",
           ],
-          prerequisites: ["os-kernel-architecture", "python-oop"],
+          prerequisites: ["os-kernel-architecture"],
           exercises: [
             "Inspect process information using standard operating system tools.",
             "Create a simple program that demonstrates concurrent tasks.",
@@ -135,7 +135,7 @@ export const operatingSystemsSecurityStage: Stage = {
             "Describe account configuration files.",
             "Apply least privilege to account management.",
           ],
-          prerequisites: ["linux-permissions", "identity-management"],
+          prerequisites: ["linux-permissions"],
           exercises: [
             "Inspect user and group information on your own Linux environment.",
             "Design a user and group structure for a hypothetical organization.",
@@ -351,7 +351,7 @@ export const operatingSystemsSecurityStage: Stage = {
             "Understand namespaces and control groups conceptually.",
             "Recognize container isolation and configuration risks.",
           ],
-          prerequisites: ["virtual-machines-hypervisors", "linux-system-hardening"],
+          prerequisites: ["virtual-machines-hypervisors"],
           exercises: [
             "Compare a container architecture with a virtual machine architecture.",
             "Study container isolation concepts using official documentation.",
